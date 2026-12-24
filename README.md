@@ -1,6 +1,21 @@
-# Hi, I’m Chethan S
+<h1 align="center">Chethan S</h1>
+<p align="center"><strong>Python Developer · Computer Vision · Machine Learning</strong></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,opencv,sklearn,fastapi,sqlite,js,docker" alt="Python, OpenCV, scikit-learn, FastAPI, SQLite, JavaScript and Docker" />
+</p>
 
-I build Python tools for computer vision and machine learning. My projects range from controlling slides with a hand gesture to explaining why a model flags a transaction.
+I build tools that interpret images, gestures, and data. My work ranges from reading the shapes in a photographed flowchart to explaining why a model flagged a transaction.
+
+## Technical skills
+
+| Area | Languages, tools & techniques |
+| :--- | :--- |
+| **Programming** | Python, JavaScript, SQL |
+| **Computer vision** | OpenCV, MediaPipe, image preprocessing, shape detection, hand tracking |
+| **Machine learning** | scikit-learn, XGBoost, Optuna, SHAP, feature engineering |
+| **Data analysis & visualization** | pandas, NumPy, Matplotlib, Chart.js |
+| **APIs & databases** | FastAPI, Pydantic, SQLite |
+| **Deployment & monitoring** | Docker, Uvicorn, Prometheus |
 
 ## Selected projects
 
@@ -10,7 +25,7 @@ I built the [computer vision module](https://github.com/Chethan-S-Skill/Flowchar
 
 ### [Gesture Control Presenter](https://github.com/Chethan-S-Skill/-Gesture-Control-Presentation) · Hands-free slides
 
-An open palm advances a slide. Holding up three fingers brings back the previous slide. I used MediaPipe to track hand movements through a webcam and PyAutoGUI to send keyboard shortcuts. A 1.5-second cooldown keeps the slides from racing ahead when you hold a gesture.
+An open palm advances a slide. Three raised fingers bring back the previous one. I used MediaPipe to track hand movements through a webcam and PyAutoGUI to send keyboard shortcuts. A 1.5-second cooldown limits repeated commands when a gesture is held.
 
 ### [Fraud Detection System](https://github.com/Chethan-S-Skill/fraud-detection-system) · Explainable machine learning
 
