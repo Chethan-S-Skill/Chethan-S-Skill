@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./chethan-coding.jpg" width="100%" alt="A young programmer seen from behind, working at a computer overlooking the city at dusk." />
+</p>
+
 <h1 align="center">Chethan S</h1>
 <p align="center"><strong>Python Developer · Computer Vision · Machine Learning</strong></p>
 <p align="center">
